@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 4.4)
-project(SmartVendimgMachin C)
+project(SmartVendingMachin C)
 
 set(CMAKE_C_STANDARD 11)
 
