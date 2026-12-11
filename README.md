@@ -72,9 +72,9 @@
 char *products[PRODUCT_COUNT] = {
     "콜라", "사이다", "아이스티", "생수", "오렌지주스"
 };
-int prices[PRODUCT_COUNT];
-int stocks[PRODUCT_COUNT];
-int sales[PRODUCT_COUNT];
+int prices[PRODUCT_COUNT] = {1500, 1500, 1800, 1000, 2000};
+int stocks[PRODUCT_COUNT] = {10, 10, 10, 10, 10};
+int sales[PRODUCT_COUNT] = {0, 0, 0, 0, 0};
 
 // 잔액과 전체 매출 관리
 int totalSales = 0;
