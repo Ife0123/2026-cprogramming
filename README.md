@@ -44,14 +44,14 @@
 
 ### 3.3 주요 함수 구성
 | 함수명 | 역할 |
-| `showProducts()` | 상품 목록 출력 |
-| `insertMoney()` | 금액 투입 및 잔액 관리 |
-| `purchase()` | 상품 구매 처리 |
-| `refund()` | 남은 잔액 환불 |
-| `showSales()` | 판매 내역 및 매출 확인 |
-| `resetMachine()` | 자판기 정보 초기화 |
-| `adminMenu()` | 관리자 기능 실행 |
-| `main()` | 프로그램 실행 및 전체 메뉴 관리 |
+| showProducts() | 상품 목록 출력 |
+| insertMoney() | 금액 투입 및 잔액 관리 |
+| purchase() | 상품 구매 처리 |
+| refund() | 남은 잔액 환불 |
+| showSales() | 판매 내역 및 매출 확인 |
+| resetMachine() | 자판기 정보 초기화 |
+| adminMenu() | 관리자 기능 실행 |
+| main() | 프로그램 실행 및 전체 메뉴 관리 |
 
 ### 3.4 데이터 관리
 상품 정보는 배열을 이용하여 관리하도록 설계하였다.
